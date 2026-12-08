@@ -2,6 +2,8 @@
 
 Badges for your blog.
 
+**NEW** Scribbles has a page where you can generate you own: https://scribbles.page/buttons 
+
 ## BearBlog
 
 ### Default (light)
@@ -40,4 +42,4 @@ Badges for your blog.
 
 `.xcf` files included for GIMP
 
-You will need to get and install the Silkscreen font in order to match whats going on with these.
+You will need to get and install the Silkscreen [[1](https://www.1001fonts.com/silkscreen-font.html), [2](https://fonts.google.com/specimen/Silkscreen?preview.script=Latn), [3](https://www.dafont.com/silkscreen.font)] font in order to match whats going on with these. 
